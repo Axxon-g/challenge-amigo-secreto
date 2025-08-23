@@ -50,7 +50,7 @@ Resultado al sortear:
 
 🌟 Captura de pantalla
 
-<img src="assets/demo.png"
+<img src="assets/demo.png"/>
 
 🤝 Contribuciones
 
