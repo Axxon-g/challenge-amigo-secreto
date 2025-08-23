@@ -1,62 +1,66 @@
-🎁 Amigo Secreto
+<h1>Amigo Secreto</h1>
 
 <div align="center"> <img src="assets/amigo-secreto.png" alt="Amigo Secreto" width="200"/> <h3>Un mini-juego divertido para practicar JavaScript y manipulación del DOM</h3> </div>
-✨ Descripción
 
-Este proyecto es un juego simple de Amigo Secreto desarrollado con HTML, CSS y JavaScript.
+<h2>✨ Descripción</h2>
+
+Este proyecto es un juego simple de Amigo Secreto desarrollado con HTML, CSS y JavaScript.<br>
 El usuario puede añadir nombres a una lista y luego sortear al azar quién será el amigo secreto.
 
-Es una excelente práctica para aprender:
-✔️ Manejo del DOM
-✔️ Arrays en JavaScript
-✔️ Eventos y funciones
-✔️ Generación de valores aleatorios
+<p>Es una excelente práctica para aprender:</p>
+<ul>
+<li>✔️ Manejo del DOM</li>
+<li>✔️ Arrays en JavaScript</li>
+<li>✔️ Eventos y funciones</li>
+<li>✔️ Generación de valores aleatorios</li>
+</ul>
 
-🚀 Tecnologías utilizadas
+<h2>Tecnologías utilizadas</h2>
 
-🟧 HTML5 → estructura de la página
+<ul>
+<li>🟧 HTML5 → estructura de la página</li>
+<li>🎨 CSS3 → estilos y diseño visual</li>
+<li>💻 JavaScript → lógica del juego</li>
+</ul>
 
-🎨 CSS3 → estilos y diseño visual
+<h2>🖥️Cómo jugar</h2>
 
-💻 JavaScript → lógica del juego
+<p>Escribe los nombres de tus amigos en el campo de texto.<br>
+Pulsa el botón Añadir para agregarlos a la lista.<br>
+Cuando tengas varios, presiona Sortear amigo.<br>
+El sistema mostrará quién fue el elegido.</p>
 
-🖥️ Cómo jugar
+<h2>📝Ejemplo de uso📝</h2>
 
-✍️ Escribe los nombres de tus amigos en el campo de texto.
+<h3>Lista añadida:</h3>
 
-➕ Pulsa el botón Añadir para agregarlos a la lista.
+<ul>
+<li>Ana</li>
+<li>Octavio</li>
+<li>Manuel</li>
+</ul>
 
-🎲 Cuando tengas varios, presiona Sortear amigo.
-
-🎉 El sistema mostrará quién fue el elegido.
-
-📝 Ejemplo de uso
-
-Lista añadida:
-
-<ul>Ana</ul>
-<ul>Octavio</ul>
-<ul>Manuel</ul>
-Resultado al sortear:
+<h3>Resultado al sortear:</h3>
 
 🎉 Tu amigo secreto es: Pedro
 
 🔮 Futuras mejoras
 
-✨ Mejorar la experiencia visual con animaciones y transiciones.
-✨ Eliminar al amigo sorteado de la lista para que no se repita.
-✨ Agregar un historial de resultados.
-✨ Soporte para modo oscuro.
-
+<ul> 
+<li>✨ Mejorar la experiencia visual con animaciones y transiciones.</li>
+<li>✨ Eliminar al amigo sorteado de la lista para que no se repita.</li>
+<li>✨ Agregar un historial de resultados.</li>
+<li>✨ Soporte para modo oscuro.</li>
+</ul>
 🌟 Captura de pantalla
 
 <img src="assets/demo.png"/>
 
-🤝 Contribuciones
+<h3>🤝Contribuciones</h3>
 
 ¡Las contribuciones son bienvenidas!
 Si tienes ideas para mejorar el proyecto, abre un issue o crea un pull request.
 
 Licencia
 
-Este proyecto es de código abierto, patrocinado por Alura LATAM– eres libre de usarlo y mejorarlo.
+©️ Este proyecto es de código abierto, patrocinado por Alura LATAM– eres libre de usarlo y mejorarlo.
