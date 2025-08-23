@@ -63,4 +63,4 @@ Si tienes ideas para mejorar el proyecto, abre un issue o crea un pull request.
 
 Licencia
 
-©️ Este proyecto es de código abierto, patrocinado por Alura LATAM– eres libre de usarlo y mejorarlo.
+©️ Este proyecto es de código abierto, patrocinado por Alura LATAM en colaboración con ORACLE– eres libre de usarlo y mejorarlo.
