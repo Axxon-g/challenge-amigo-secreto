@@ -9,6 +9,17 @@ function agregarAmigo() {
     return;
   }
 
+  // Validar que solo tenga letras y espacios
+  let soloLetras = /^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+$/;
+
+  if (!soloLetras.test(nombre)) {
+    alert(
+      "❌ El nombre no puede contener números ni caracteres especiales. Solo letras."
+    );
+    input.value = "";
+    return;
+  }
+
   amigos.push(nombre);
   input.value = "";
   mostrarLista();
